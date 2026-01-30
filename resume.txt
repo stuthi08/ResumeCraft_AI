@@ -1,0 +1,49 @@
+Name: Ananya Sharma
+Location: Bengaluru, India
+Email: ananya.sharma@email.com
+LinkedIn: linkedin.com/in/ananyasharma
+
+Professional Summary:
+Detail-oriented Machine Learning Engineer with 2.5 years of experience building data-driven applications.
+Strong background in Python, data analysis, and machine learning model development.
+Experienced in working with cross-functional teams to deliver scalable AI solutions.
+
+Technical Skills:
+- Programming: Python, JavaScript, SQL
+- Machine Learning: Scikit-learn, TensorFlow (basic), Keras
+- Data Analysis: Pandas, NumPy, Matplotlib, Seaborn
+- NLP: Text preprocessing, TF-IDF, basic transformers
+- Tools & Platforms: Git, Docker (basic), Jupyter Notebook
+- Cloud: Google Cloud Platform (BigQuery, Cloud Storage – beginner level)
+
+Work Experience:
+Machine Learning Engineer  
+XYZ Technologies, Bengaluru  
+June 2022 – Present
+
+- Built and deployed ML models for customer churn prediction with 82% accuracy.
+- Designed data preprocessing pipelines using Pandas and NumPy.
+- Collaborated with backend engineers to integrate ML APIs using FastAPI.
+- Performed exploratory data analysis to identify business insights.
+- Participated in code reviews and agile sprint planning.
+
+Projects:
+Resume Screening Tool
+- Developed an NLP-based resume screening system using TF-IDF and cosine similarity.
+- Implemented keyword extraction to match resumes with job descriptions.
+
+Customer Sentiment Analysis
+- Built a sentiment analysis pipeline using logistic regression.
+- Achieved 78% accuracy on internal datasets.
+
+Education:
+B.Tech in Computer Science  
+ABC Institute of Technology  
+2018 – 2022
+
+Certifications:
+- Google Cloud Study Jam – Machine Learning Track
+- Python for Data Science (Coursera)
+
+Soft Skills:
+Problem-solving, Communication, Team Collaboration, Time Management

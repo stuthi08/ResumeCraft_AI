@@ -1,0 +1,30 @@
+Job Title: Senior Machine Learning Engineer
+
+Location: Bengaluru (Hybrid)
+
+Job Description:
+We are seeking a Senior Machine Learning Engineer to design, develop, and deploy
+production-grade machine learning systems at scale.
+
+Key Responsibilities:
+- Build and deploy scalable ML models using Python and PyTorch.
+- Design end-to-end ML pipelines including data ingestion, training, evaluation, and monitoring.
+- Work with large-scale datasets and distributed systems.
+- Collaborate with data engineers and product teams to deliver AI-driven features.
+- Optimize models for performance and scalability in production.
+
+Required Skills:
+- 4+ years of experience in Machine Learning or Data Science.
+- Strong proficiency in Python.
+- Hands-on experience with PyTorch.
+- Experience deploying ML models to production environments.
+- Strong understanding of model evaluation, monitoring, and MLOps concepts.
+- Experience with cloud platforms (AWS or GCP) in production settings.
+
+Preferred Qualifications:
+- Experience with NLP using transformer-based models.
+- Familiarity with Kubernetes and CI/CD pipelines.
+- Experience in mentoring junior engineers.
+
+Education:
+Bachelor’s or Master’s degree in Computer Science, AI, or related field.
